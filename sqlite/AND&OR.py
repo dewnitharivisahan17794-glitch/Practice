@@ -19,3 +19,6 @@ c.execute("SELECT * FROM customer WHERE Last_name LIKE 'st%' OR Last_name LIKE '
 items = c.fetchall()
 for item in items:
     print(item)
+
+connect.commit()
+connect.close()

@@ -16,6 +16,10 @@ Last_name text,
 email text
 )""")
 
+#By using ;
+    # cursor.execute("DROP TABLE customer").
+    # we can remove customer table. 
+
 #Datatypes:
 #NULL = UNKNOWN OR MISSING DATA
 #INTEGER = 1, 2, 3,...

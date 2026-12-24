@@ -67,3 +67,5 @@ items = c.fetchall()
 for item in items:
     print(item)
 
+connect.commit()
+connect.close()
